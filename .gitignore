@@ -1,0 +1,15 @@
+*
+!/.gitignore
+!/README.md
+!/说明.md
+!/XYIntelBattery.cpp
+!/Info.plist
+!/kmod.c
+!/bridge.c
+!/policy.h
+!/test.c
+!/intel.sh
+!/install.py
+!/安装.command
+!/验收.command
+!/回退.command
