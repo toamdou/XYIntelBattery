@@ -6,6 +6,9 @@
 !/Info.plist
 !/kmod.c
 !/bridge.c
+!/obc.m
+!/lilu.cpp
+!/charger.h
 !/policy.h
 !/test.c
 !/intel.sh

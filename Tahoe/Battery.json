@@ -1,0 +1,24 @@
+{
+  "components": [
+    "Battery"
+  ],
+  "files": {
+    "Battery/Kexts/XYIntelBattery.kext/Contents/Info.plist": "fe79be5500d27adc5500012b30f3819359eb3e17089e8e3553452fbb5a4d0162",
+    "Battery/Kexts/XYIntelBattery.kext/Contents/MacOS/XYIntelBattery": "c28e637d30eba0e37d3e416e69659f2e376e81066edca164fb3d1af5689e77f2",
+    "Battery/Kexts/XYIntelBattery.kext/Contents/_CodeSignature/CodeResources": "6686de10a28a2fe11b36cbb86dcbacc827cfc4ea116b4dabf1845e5aee629e9b",
+    "Battery/Library/LaunchDaemons/local.xingyao.battery.plist": "2606845d7ea0619e934f3fd09ad28014f487fee32c83707b2781b8e1303ff1c8",
+    "Battery/Library/PrivilegedHelperTools/local.xingyao.battery": "b65540b537242feef0a00ec593867bba1f2e21b80cf403b3dbb6a21f26ccb7fb",
+    "Battery/entry.plist": "f6445e861244226807fde8afb90f04418b435383f6333cedd6ffddaa25e5d61b"
+  },
+  "opencore": [
+    "5af6acdaabdf02f8727fd3ee2aac3ae8388f4059ce939970e167a503d12aa82a",
+    "9ef21f9d846a992c030fa5858736a6d9efa70a3b4ad88b8d747338bb457b14d4"
+  ],
+  "release": "1.0",
+  "tools": {
+    "Install.command": "dd389ee1f4358de0addfbe8fb6ffb3c4028f893454b70f21e84cabdac189310d",
+    "install.py": "72b7f2c704a1bd2b44870e3b9c22b6c5677f8610e49a5133d6d65fce8800bd76",
+    "macserial": "43cc5c78d663074de30e306627fa31836db6c92d542c06b33b9e3acdd1106cab",
+    "ocvalidate": "c76f907d5caad299889a2314ae68f03cd8538ad53f65a3c2c7c95ae0d0bb0b38"
+  }
+}

@@ -6,6 +6,7 @@
 #include <unistd.h>
 #include <string.h>
 #include "policy.h"
+#include "charger.h"
 
 static const char *limitName = "debug.xingyao_charge_limit";
 static volatile sig_atomic_t quitting;
@@ -27,15 +28,21 @@ static int flag(io_service_t s, CFStringRef key) {
     return result == 0 || result == 1 ? result : -1;
 }
 
-static int request(void) {
+static int request(bool verbose) {
+    static ChargerSession session = {-1,-1};
     io_service_t manager = IOServiceGetMatchingService(kIOMainPortDefault, IOServiceMatching("AppleSmartBatteryManager"));
     io_service_t battery = IOServiceGetMatchingService(kIOMainPortDefault, IOServiceMatching("AppleSmartBattery"));
     int inhibit = manager ? flag(manager, CFSTR("Charging Inhibited")) : -1;
     int ac = battery ? flag(battery, CFSTR("ExternalConnected")) : -1;
     if (manager) IOObjectRelease(manager);
     if (battery) IOObjectRelease(battery);
-    if (ac != 1) return ac;
-    return inhibit;
+    int event = readInt("debug.xy_charger_event");
+    int bus = chargerSignal(&session,ac,event);
+    if (inhibit >= 0) session.hold = -1;
+    OBCState obc = {-1, -1};
+    if ((ac == 1 && inhibit < 0) || verbose) obc = readOBC();
+    if (verbose) printf("ac=%d inhibit=%d bus_event=%d bus_hold=%d obc_active=%d obc_target=%d\n",ac,inhibit,event,bus,obc.active,obc.target);
+    return requestedHold(ac, inhibit >= 0 ? inhibit : bus, obc);
 }
 
 static bool apply(int before, int target) {
@@ -43,13 +50,21 @@ static bool apply(int before, int target) {
     int error = sysctlbyname(limitName, NULL, NULL, &target, sizeof(target));
     int actual = readInt(limitName);
     fprintf(stderr, "PMC2 %d -> %d, result %d, readback %d\n", before, target, error, actual);
-    return actual == target;
+    return error == 0 && actual == target;
 }
 
 int main(int argc, char **argv) {
-    if (argc == 2 && !strcmp(argv[1], "--check")) {
-        printf("BDVT=%d CH0C=%d hold=%d limit=%d (-1 表示未知或尚未收到请求)\n",
-            readInt("debug.xy_bdvt"), readInt("debug.xy_ch0c"), request(), readInt(limitName));
+    bool observe = argc == 2 && !strcmp(argv[1], "--observe");
+    if (observe || (argc == 2 && !strcmp(argv[1], "--check"))) {
+        Policy snapshot = {.previous = -1};
+        for (int i = 0; i < (observe ? 3 : 1); ++i) {
+            if (i) sleep(15);
+            int hold = request(true), limit = readInt(limitName);
+            printf("BDVT=%d CH0C=%d hold=%d limit=%d (-1 表示未知或尚未收到请求)\n",
+                readInt("debug.xy_bdvt"), readInt("debug.xy_ch0c"), hold, limit);
+            if (observe) printf("read-only proposal=%d (-1 表示不操作)\n",decide(&snapshot,hold,limit));
+            fflush(stdout);
+        }
         return 0;
     }
     if (argc != 1 || geteuid() != 0) return 1;
@@ -57,7 +72,7 @@ int main(int argc, char **argv) {
     signal(SIGINT, finish);
     Policy p = {.previous = -1};
     while (!quitting) {
-        int hold = request();
+        int hold = request(false);
         if (hold < 0) p.previous = -1;
         if (hold >= 0 && (p.owned || hold)) {
             int current = readInt(limitName);
