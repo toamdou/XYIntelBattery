@@ -10,14 +10,23 @@
     "Battery/Library/PrivilegedHelperTools/local.xingyao.battery": "b65540b537242feef0a00ec593867bba1f2e21b80cf403b3dbb6a21f26ccb7fb",
     "Battery/entry.plist": "f6445e861244226807fde8afb90f04418b435383f6333cedd6ffddaa25e5d61b"
   },
-  "opencore": [
-    "5af6acdaabdf02f8727fd3ee2aac3ae8388f4059ce939970e167a503d12aa82a",
-    "9ef21f9d846a992c030fa5858736a6d9efa70a3b4ad88b8d747338bb457b14d4"
+  "kind": "Battery",
+  "operations": [
+    {
+      "dest": "/Library/LaunchDaemons/local.xingyao.battery.plist",
+      "mode": "copy",
+      "source": "Battery/Library/LaunchDaemons/local.xingyao.battery.plist"
+    },
+    {
+      "dest": "/Library/PrivilegedHelperTools/local.xingyao.battery",
+      "mode": "copy",
+      "source": "Battery/Library/PrivilegedHelperTools/local.xingyao.battery"
+    }
   ],
   "release": "1.0",
   "tools": {
-    "Install.command": "dd389ee1f4358de0addfbe8fb6ffb3c4028f893454b70f21e84cabdac189310d",
-    "install.py": "72b7f2c704a1bd2b44870e3b9c22b6c5677f8610e49a5133d6d65fce8800bd76",
+    "Install.command": "a0bbd0118b162ecc720708ae4ca84c4b7080dfd75e760ee361dd1a43bdfa6d23",
+    "XingyaoInstaller": "4a757e603f8fe0095734eee533b8a5c1c97549436bf5f8b62bbbfa95dcff4813",
     "macserial": "43cc5c78d663074de30e306627fa31836db6c92d542c06b33b9e3acdd1106cab",
     "ocvalidate": "c76f907d5caad299889a2314ae68f03cd8538ad53f65a3c2c7c95ae0d0bb0b38"
   }

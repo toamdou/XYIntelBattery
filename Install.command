@@ -1,9 +1,10 @@
 #!/bin/bash
 set -euo pipefail
-export PATH=/usr/bin:/bin:/usr/sbin:/sbin
-dir=$(mktemp -d)
+cd "$(dirname "$0")"
+pkg='Xingyao14-Battery-R39-Offline-1.0.zip'
+[[ -f "$pkg" ]] || { echo "请将 $pkg 放在脚本旁，或直接双击解压后的 Install.command。"; exit 1; }
+echo 'ca449f45ecc709a101d3c80d588b5ac748ebfae825b4e30b79bf7c884e018e76  Xingyao14-Battery-R39-Offline-1.0.zip' | /usr/bin/shasum -a 256 -c -
+dir=$(/usr/bin/mktemp -d)
 trap 'rm -rf "$dir"' EXIT
-curl --proto '=https' --proto-redir '=https' --retry 2 -fsSL 'https://github.com/toamdou/XYIntelBattery/releases/download/1.0/Xingyao14-Battery-1.0.zip' -o "$dir/package.zip"
-echo 'a40e45bc36e7e67cffb37d73e6f73a322ef9884888e5c3570f972f2eff25b56a  package.zip' | (cd "$dir" && shasum -a 256 -c -)
-unzip -q "$dir/package.zip" -d "$dir"
-bash "$dir/Xingyao14-Battery-1.0/Install.command" "$@"
+/usr/bin/unzip -q "$pkg" -d "$dir"
+/bin/bash "$dir/Xingyao14-Battery-R39-Offline-1.0/Install.command" "$@"
