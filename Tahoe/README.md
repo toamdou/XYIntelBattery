@@ -1,6 +1,6 @@
 # 星耀 14 · XYIntelBattery · Lilu 电池桥
 
-[下载 1.0](https://github.com/toamdou/XYIntelBattery/releases/download/1.0/Xingyao14-Battery-R39-Offline-1.0.zip) · [全部组件和详细安装教程](https://github.com/toamdou/xingyao14-macos-tahoe)
+[下载 1.0](https://github.com/toamdou/XYIntelBattery/releases/download/1.0/Xingyao14-Battery-R48-Offline-1.0.zip) · [全部组件和详细安装教程](https://github.com/toamdou/xingyao14-macos-tahoe)
 
 需要 Lilu 1.7.3+、VirtualSMC 1.3.9+ 和 SMCBatteryManager。充电控制还需配套 PanelBridge 和板级服务。已观察到 ChargeInhibit 请求，未证明持续停充或恢复。
 
@@ -8,14 +8,14 @@
 
 | 组件与源码 | 离线安装包 | 版本说明 |
 |---|---|---|
-| [780M 全组件离线安装](https://github.com/toamdou/xingyao14-macos-tahoe) | [下载 ZIP](https://github.com/toamdou/xingyao14-macos-tahoe/releases/download/1.0/Xingyao14-All-R39-Offline-1.0.zip) | [发行记录](https://github.com/toamdou/xingyao14-macos-tahoe/releases/tag/1.0) |
-| [OpenCore 1.0.8 加速版](https://github.com/toamdou/Xingyao14-OpenCore) | [下载 ZIP](https://github.com/toamdou/Xingyao14-OpenCore/releases/download/1.0/Xingyao14-EFI-R39-Offline-1.0.zip) | [发行记录](https://github.com/toamdou/Xingyao14-OpenCore/releases/tag/1.0) |
-| [CPU 调试版 + AX210 Wi-Fi](https://github.com/toamdou/Xingyao14-OpenCore) | [下载 ZIP](https://github.com/toamdou/Xingyao14-OpenCore/releases/download/1.0/Xingyao14-CPU-R39-Offline-1.0.zip) | [发行记录](https://github.com/toamdou/Xingyao14-OpenCore/releases/tag/1.0) |
-| [控制中心 37.0](https://github.com/toamdou/Xingyao14-ControlCenter) | [下载 ZIP](https://github.com/toamdou/Xingyao14-ControlCenter/releases/download/1.0/Xingyao14-App-R39-Offline-1.0.zip) | [发行记录](https://github.com/toamdou/Xingyao14-ControlCenter/releases/tag/1.0) |
-| [FT9365 指纹 1.0.1](https://github.com/toamdou/NativeTouchID/tree/ft9365-port) | [下载 ZIP](https://github.com/toamdou/NativeTouchID/releases/download/1.0/Xingyao14-Touch-R39-Offline-1.0.zip) | [发行记录](https://github.com/toamdou/NativeTouchID/releases/tag/1.0) |
-| [OpenUSB4 0.12.0 · R13](https://github.com/toamdou/OpenUSB4-Xingyao14-R7H255) | [下载 ZIP](https://github.com/toamdou/OpenUSB4-Xingyao14-R7H255/releases/download/1.0/Xingyao14-USB4-R39-Offline-1.0.zip) | [发行记录](https://github.com/toamdou/OpenUSB4-Xingyao14-R7H255/releases/tag/1.0) |
-| [XYIntelBattery · Lilu 电池桥](https://github.com/toamdou/XYIntelBattery) | [下载 ZIP](https://github.com/toamdou/XYIntelBattery/releases/download/1.0/Xingyao14-Battery-R39-Offline-1.0.zip) | [发行记录](https://github.com/toamdou/XYIntelBattery/releases/tag/1.0) |
-| [XingyaoAudio · macOS HAL](https://github.com/toamdou/nahimic-linux/tree/main/xingyao) | [下载 ZIP](https://github.com/toamdou/nahimic-linux/releases/download/1.0/Xingyao14-Audio-R39-Offline-1.0.zip) | [发行记录](https://github.com/toamdou/nahimic-linux/releases/tag/1.0) |
+| [780M 全组件离线安装](https://github.com/toamdou/xingyao14-macos-tahoe) | [下载 ZIP](https://github.com/toamdou/xingyao14-macos-tahoe/releases/download/1.0/Xingyao14-All-R48-Offline-1.0.zip) | [发行记录](https://github.com/toamdou/xingyao14-macos-tahoe/releases/tag/1.0) |
+| [OpenCore 1.0.8 加速版](https://github.com/toamdou/Xingyao14-OpenCore) | [下载 ZIP](https://github.com/toamdou/Xingyao14-OpenCore/releases/download/1.0/Xingyao14-EFI-R48-Offline-1.0.zip) | [发行记录](https://github.com/toamdou/Xingyao14-OpenCore/releases/tag/1.0) |
+| [CPU 调试版 + AX210 Wi-Fi](https://github.com/toamdou/Xingyao14-OpenCore) | [下载 ZIP](https://github.com/toamdou/Xingyao14-OpenCore/releases/download/1.0/Xingyao14-CPU-R48-Offline-1.0.zip) | [发行记录](https://github.com/toamdou/Xingyao14-OpenCore/releases/tag/1.0) |
+| [控制中心 47.0](https://github.com/toamdou/Xingyao14-ControlCenter) | [下载 ZIP](https://github.com/toamdou/Xingyao14-ControlCenter/releases/download/1.0/Xingyao14-App-R48-Offline-1.0.zip) | [发行记录](https://github.com/toamdou/Xingyao14-ControlCenter/releases/tag/1.0) |
+| [FT9365 指纹 1.0.1](https://github.com/toamdou/NativeTouchID/tree/ft9365-port) | [下载 ZIP](https://github.com/toamdou/NativeTouchID/releases/download/1.0/Xingyao14-Touch-R48-Offline-1.0.zip) | [发行记录](https://github.com/toamdou/NativeTouchID/releases/tag/1.0) |
+| [OpenUSB4 0.12.0 · R42](https://github.com/toamdou/OpenUSB4-Xingyao14-R7H255) | [下载 ZIP](https://github.com/toamdou/OpenUSB4-Xingyao14-R7H255/releases/download/1.0/Xingyao14-USB4-R48-Offline-1.0.zip) | [发行记录](https://github.com/toamdou/OpenUSB4-Xingyao14-R7H255/releases/tag/1.0) |
+| [XYIntelBattery · Lilu 电池桥](https://github.com/toamdou/XYIntelBattery) | [下载 ZIP](https://github.com/toamdou/XYIntelBattery/releases/download/1.0/Xingyao14-Battery-R48-Offline-1.0.zip) | [发行记录](https://github.com/toamdou/XYIntelBattery/releases/tag/1.0) |
+| [XingyaoAudio · macOS HAL](https://github.com/toamdou/nahimic-linux/tree/main/xingyao) | [下载 ZIP](https://github.com/toamdou/nahimic-linux/releases/download/1.0/Xingyao14-Audio-R48-Offline-1.0.zip) | [发行记录](https://github.com/toamdou/nahimic-linux/releases/tag/1.0) |
 
 整机首次安装选第一行。只想让系统先显示桌面、连接 Wi-Fi 或排查黑屏，选 CPU 调试版。各组件独立维护，链接固定到同一发行批次。GitHub 自动生成的 Source code 压缩包不含完整预编译载荷。
 
@@ -52,7 +52,7 @@ bash Install.command --export "$HOME/Desktop/EFI-Xingyao-CPU"
 
 1. 启动目标 macOS。解压第一行 **All** 总包。运行 `bash Install.command --probe`，仅核对清单、操作系统和硬件，不挂载 EFI。探测未覆盖所有固件差异。
 2. 双击 `Install.command`，输入一次管理员密码。总包只读扫描内置盘 EFI，优先定位唯一已启用 XY74Bringup 和 `-phxfbon` 的星耀加速配置，不按卷名或分区号猜测。找到后更新对应驱动、板级 ACPI 和启动参数，保留原 OpenCore 引导程序、身份、其他系统目录及自定义配置。只有一份星耀 CPU 配置时可将其升级到加速版。空盘请先部署独立 EFI。多个同优先级目标时停止，核对 `diskutil list` 后可用 `bash Install.command --esp diskNsM` 指定目标，外置盘也需手动指定。
-3. 总包离线部署加速版 OpenCore、780M 内核与用户态组件、Metal、VCN/AV1、调度和电源服务，以及匹配的 Wi-Fi、蓝牙、USB4、指纹、电池桥、音效和控制中心。缺少匹配的 AX210、双 NHI 或指纹传感器时跳过对应配置。使用本机 `kmutil` 重建并检查 AuxKC，避免分发另一台机器的内核集合。无需按 R15 到 R37 逐代升级。
+3. 总包离线部署加速版 OpenCore、780M 内核与用户态组件、Metal、VCN/AV1、调度和电源服务，以及匹配的 Wi-Fi、蓝牙、USB4、指纹、电池桥、音效和控制中心。缺少匹配的 AX210、双 NHI 或指纹传感器时跳过对应配置。使用本机 `kmutil` 重建并检查 AuxKC，避免分发另一台机器的内核集合。无需按 R15 到 R47 逐代升级。
 4. 保存终端中的回退编号。确认写入成功后手动重启，并从刚才选定的磁盘启动。进入桌面等待至少 90 秒，再从“应用程序”打开 XingyaoControlCenter。按需授予系统权限，在系统设置中录入指纹。安装器不代替用户录入或清除指纹。
 
 单独更新组件时解压对应 ZIP，操作入口相同。USB4、指纹和电池独立包会修改已有 OC 配置，需要官方或本系列 OpenCore 1.0.8 x64。单独安装控制中心不会自动补齐后台服务。EFI 独立包只部署启动文件，无法单独提供完整 Metal 加速。Wi-Fi 和蓝牙随 EFI 分发。
@@ -70,13 +70,13 @@ system_profiler SPDisplaysDataType
 
 | 项目 | 预期与边界 |
 |---|---|
-| 加速版 | `xyphx=74` 与 `-phxfbon`。PhxBringup 为 Build 85、UUID 前缀 `159C29D5`，PhxAccel 为 `6E422A6A`。还要检查 Metal、实际窗口合成和睡眠唤醒。仅加载 kext 不能证明加速有效。 |
+| 加速版 | `xyphx=74` 与 `-phxfbon`。PhxBringup 为 Build 85、UUID 前缀 `C6D95BFA`，PhxAccel 为 `6E422A6A`。还要检查 Metal、实际窗口合成和睡眠唤醒。仅加载 kext 不能证明加速有效。 |
 | CPU 调试版 | `-phxfboff`，无 `xyphx=74`、`-phxfbon` 或活动 PhxBringup。阻止 PhxAccel，使用固件帧缓冲及软件渲染。保留 AX210、蓝牙及 AWDL 参数。高刷、亮度控制、硬解和图形性能会受限。 |
-| 调度与面板 | PhxS0ix 22.8.0、PanelBridge 1.5.1、PhxCPPC 1.0.3。零拷贝保持保护停用，外接显示需要额外板级验证。 |
+| 调度与面板 | PhxS0ix 22.11.0、PanelBridge 1.6.0、PhxCPPC 1.0.3。零拷贝保持保护停用，外接显示需要额外板级验证。 |
 | 无线与 USB4 | 先测试联网、蓝牙、实际 AirDrop 传输和可信扩展坞冷启动。AWDL 接口存在不能证明隔空投送速度，USB4 热插拔未完整验收。 |
 | 电池与指纹 | 已观察到充电请求，持续停充与恢复还待验证。指纹需实测录入、锁屏解锁与密码回退。 |
 
-**构建说明** · 控制中心 R37 已集成启动体检。PhxBringup Build 85 采用实机重启后载入的 `159C29D5`，启动、电源与 VCN 恢复脚本同步到 R39。调频诊断曾返回 `-2`，仍需验证实际升降频。
+**构建说明** · 控制中心 R47 已集成启动体检。PhxBringup Build 85 采用实机重启后载入的 `C6D95BFA`，启动、电源与 VCN 恢复脚本同步到 R48。R48 增加 SDC4203 显示恢复，R47 更新热管理和键盘唤醒，R45 更新 HAL，R44 更新电源键，R42 更新双 NHI。早期调频诊断曾返回 `-2`，仍需验证实际升降频。
 
 ## 四、回退和排障
 
